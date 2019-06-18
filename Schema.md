@@ -22,7 +22,6 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `body`            | string    | not null                  |
-| `reactions`       | string    |                           |
 | `author_id`       | string    | not null, indexed, foreign key |        
 | `channel_id`      | string    | not null, indexed, foreign key |
 | `thread_id`       | string    | indexed, foreign key      |
@@ -36,6 +35,19 @@
 + index on `[:author_id, :channel_id], unique: true`
 
 
+## `reactions`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `body`            | string    | not null                  |
+| `author_id`       | integer   | not null, indexed, foreign key |
+| `message_id`      | integer   | not null, indexed, foreign key |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
++ `author_id` references `users`
++ `message_id` references `messages`
++ index on `[:author_id, :message_id]`
 
 ## `channels`
 | column name       | data type | details                   |
@@ -60,10 +72,21 @@
 | `id`              | integer   | not null, primary key     |
 | `user_id`         | integer   | not null, indexed, foreign key  |
 | `channel_id`      | integer   | not null, indexed, foreign key  |
-| `thread_id`       | integer   | indexed, foreign key      |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
 + `user_id` references `users`
 + `channel_id` references `channels`
-+ `thread_id` references `messages`
+
+
+## `message_features` (joins)
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `message_id`      | integer   | not null, indexed, foreign key  |
+| `reaction_id`     | integer   | not null, indexed, foreign key  |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
++ `message_id` references `messages`
++ `reaction_id` references `reactions`
