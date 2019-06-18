@@ -77,16 +77,3 @@
 
 + `user_id` references `users`
 + `channel_id` references `channels`
-
-
-## `message_features` (joins)
-| column name       | data type | details                   |
-|:------------------|:---------:|:--------------------------|
-| `id`              | integer   | not null, primary key     |
-| `message_id`      | integer   | not null, indexed, foreign key  |
-| `reaction_id`     | integer   | not null, indexed, foreign key  |
-| `created_at`      | datetime  | not null                  |
-| `updated_at`      | datetime  | not null                  |
-
-+ `message_id` references `messages`
-+ `reaction_id` references `reactions`
