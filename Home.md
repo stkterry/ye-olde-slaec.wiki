@@ -5,3 +5,5 @@ Welcome to the ye-olde-slaec wiki!
 + [Schema](https://github.com/stkterry/ye-olde-slaec/wiki/Schema "Schema")
 
 + [Sample State](https://github.com/stkterry/ye-olde-slaec/wiki/Sample-State "Sample State")
+
++ [Frontend Routes](https://github.com/stkterry/ye-olde-slaec/wiki/Sample-State "Frontend Routes")
