@@ -6,4 +6,4 @@ Welcome to the ye-olde-slaec wiki!
 
 + [Sample State](https://github.com/stkterry/ye-olde-slaec/wiki/Sample-State "Sample State")
 
-+ [Frontend Routes](https://github.com/stkterry/ye-olde-slaec/wiki/Sample-State "Frontend Routes")
++ [Frontend Routes](https://github.com/stkterry/ye-olde-slaec/wiki/Frontend-Routes "Frontend Routes")
