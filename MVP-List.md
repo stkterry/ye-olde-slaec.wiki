@@ -31,5 +31,8 @@
   + One-on-one messages cannot invite more users
 
 ### 6. Multi-Person DM (07/05/2019 - 2 Days)
+  + *Create* a workspace
+  + Each workspace can have many channels and users
+  + Invite only
 
 ### 7. Production README (07/05/2019 - 0.25 Days)
