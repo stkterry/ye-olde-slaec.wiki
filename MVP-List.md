@@ -10,7 +10,7 @@
 
 ### 3. Live Chat (06/27/2019 - 2 Days)
   + *Create*, *Read*, *Edit*, and *Delete* messages
-  + View all messages in the channel (message feed)
+  + *View* all messages in the channel (message feed)
   + Messages update for all users simultaneously
   + Add reactions to messages
   + Users can start a message thread
