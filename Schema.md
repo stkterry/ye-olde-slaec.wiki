@@ -57,8 +57,8 @@
 | `created_by`      | integer   | not null, indexed, foreign key     |
 | `purpose`         | string    |                           |
 | `topic`           | string    |                           |
-| `is_dm`           | string    | not null, default false   |
-| `is_private`      | string    | not null, default false   |
+| `is_dm`           | boolean   | not null, default false   |
+| `is_private`      | boolean   | not null, default false   |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
